@@ -40,7 +40,7 @@ The vanilla DiracX web interface:
 - **Output**: Static export (`output: "export"`)
 - **Authentication**: [@axa-fr/react-oidc](https://github.com/AxaFrance/oidc-client)
 - **Testing**: [Cypress](https://www.cypress.io/) for end-to-end tests
-- **Serving**: Nginx in production (Docker image)
+- **Serving**: Nginx in production (Docker image). A `Content-Security-Policy` header, in `config/nginx/default.conf`, only lets the browser load scripts and data from the same domain. Code that needs another domain has to add it there
 
 ### extensions (gubbins)
 
